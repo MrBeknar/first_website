@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title>Мой первый сайт</title>
+     <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="card">
+     <h1>Привет, меня зовут Бекнар!</h1>
+     <p>Это мой первый сайт, здесь я буду рассказывать о себе .</p>
+     <nav>
+         <a href="index.html">Главная</a>
+         <a href="galery.html">Галерея</a>
+     </nav>
+     <h2>Обо мне</h2>
+     <p>Мне 14 лет, я учусь программированию.</p>
+     
+     <h2 id="welcome-text">Добро пожаловать на мой сайт!</h2>
+
+     <button onclick="sayHello()">Поздароваться</button>
+     <button onclick="changeWelcomeText()">Изменить приветствие</button>
+     <button onclick="toggleBackgroundColor()">Поменять фон</button>
+     <button onclick="toggleHobby()">Показать хобби</button>
+
+     <p id="hobbyText" style="display:none;">Мое любимое хобби баскетбол</p>
+    
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
